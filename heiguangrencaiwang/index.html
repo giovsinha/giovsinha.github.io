@@ -1,0 +1,870 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑光人才网官网登录_摄影化妆造型招聘平台_影楼职业发展</title>
+<meta name="description" content="黑光人才网官网登录入口与使用指南，面向影楼、摄影机构与造型团队，提供简历投递、职位搜索、企业认证、面试沟通与职业成长资讯。">
+<meta name="keywords" content="黑光人才网官网登录,摄影招聘,影楼招聘,化妆造型招聘,黑光人才网">
+<meta name="theme-color" content="#1f4d7a">
+<link rel="canonical" href="https://www.heiguangtalent.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="黑光人才网官网登录_摄影化妆造型招聘平台_影楼职业发展">
+<meta property="og:description" content="黑光人才网官网登录入口与使用指南，摄影、化妆、修图、影楼运营岗位一站式求职服务。">
+<style>
+:root{
+  --brand:#1f4d7a;
+  --brand-2:#2f7fb8;
+  --brand-soft:#e7f1f9;
+  --accent:#e58a3a;
+  --accent-soft:#fdf0e4;
+  --ink:#17222e;
+  --ink-2:#3c4c5c;
+  --muted:#6a7b8c;
+  --line:#d9e3ec;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --ok:#1f8a5b;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(23,34,46,.08);
+  --shadow-lg:0 18px 48px rgba(23,34,46,.14);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-2);color:#fff}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(1.2) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;height:64px}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(47,127,184,.35);
+}
+.nav-toggle{
+  margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:38px;display:grid;place-items:center;gap:4px;padding:9px;
+}
+.nav-toggle span{display:block;width:100%;height:2px;background:var(--ink-2);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.main-nav{
+  position:absolute;left:0;right:0;top:64px;background:#fff;border-bottom:1px solid var(--line);
+  display:none;flex-direction:column;padding:.5rem 1rem 1rem;box-shadow:var(--shadow);
+}
+.main-nav.open{display:flex}
+.main-nav a{
+  padding:.7rem .4rem;color:var(--ink-2);font-weight:600;font-size:.95rem;
+  border-bottom:1px dashed var(--line);
+}
+.main-nav a:last-child{border-bottom:0}
+.main-nav a:hover{color:var(--brand);text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#123a5e 0%,var(--brand) 45%,var(--brand-2) 100%);
+  color:#fff;padding:3.2rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle at center,rgba(229,138,58,.35),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;gap:2rem;position:relative;z-index:1}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:600;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.34rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.dot{width:7px;height:7px;border-radius:50%;background:#7ce0a8;box-shadow:0 0 0 4px rgba(124,224,168,.2)}
+h1{font-size:clamp(1.6rem,4.4vw,2.5rem);line-height:1.3;margin:0 0 .8rem;letter-spacing:.5px}
+.hero p{color:#dbe9f5;margin:0 0 1.4rem;max-width:44rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(229,138,58,.35)}
+.btn-primary:hover{background:#d97a2a;box-shadow:0 14px 30px rgba(229,138,58,.45)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin:0;padding:0;list-style:none}
+.hero-stats li{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:12px;padding:.85rem 1rem;
+}
+.hero-stats b{display:block;font-size:1.35rem;color:#fff;letter-spacing:.5px}
+.hero-stats span{font-size:.82rem;color:#c5dbee}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.25);
+  background:#0d2a44;
+}
+.hero-figure img{width:100%;aspect-ratio:16/11;object-fit:cover}
+
+/* quick login panel */
+.login-panel{
+  margin-top:-2rem;position:relative;z-index:5;
+}
+.login-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:1.2rem;display:grid;gap:1rem;
+}
+.login-card h2{font-size:1.05rem;margin:0;display:flex;align-items:center;gap:.5rem}
+.login-card h2::before{content:"";width:4px;height:16px;border-radius:2px;background:var(--accent)}
+.login-tabs{display:flex;gap:.5rem;flex-wrap:wrap}
+.login-tab{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.38rem .95rem;font-size:.85rem;color:var(--ink-2);font-weight:600;
+}
+.login-tab[aria-selected="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.login-hint{
+  font-size:.9rem;color:var(--ink-2);background:var(--brand-soft);
+  border-left:4px solid var(--brand-2);border-radius:0 10px 10px 0;padding:.75rem .9rem;margin:0;
+}
+.login-actions{display:flex;flex-wrap:wrap;gap:.6rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--brand);border-radius:10px;
+  padding:.5rem 1rem;font-size:.86rem;font-weight:700;transition:.2s;
+}
+.mini-btn:hover{background:var(--brand-soft);border-color:var(--brand-2)}
+
+/* sections */
+section{padding:3rem 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.4px;
+  color:var(--brand-2);background:var(--brand-soft);padding:.24rem .7rem;border-radius:6px;margin-bottom:.7rem;
+}
+h2.title{font-size:clamp(1.35rem,3vw,1.85rem);margin:0 0 .6rem;line-height:1.35}
+.section-head p{color:var(--muted);margin:0}
+h3{font-size:1.08rem;margin:0 0 .5rem;line-height:1.45}
+
+/* grid cards */
+.grid{display:grid;gap:1.1rem;grid-template-columns:1fr}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd5e9}
+.card p{color:var(--ink-2);font-size:.93rem;margin:.4rem 0 0}
+.card-meta{font-size:.8rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}
+.tag{
+  display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand);
+  background:var(--brand-soft);border-radius:6px;padding:.14rem .55rem;
+}
+.tag.accent{color:#a25a12;background:var(--accent-soft)}
+
+/* steps */
+.steps{display:grid;gap:1.1rem;counter-reset:step}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;display:grid;gap:.4rem;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;
+  box-shadow:0 6px 16px rgba(31,77,122,.25);
+}
+.step p{color:var(--ink-2);font-size:.93rem;margin:0}
+
+/* jobs filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;margin-bottom:1.2rem;
+}
+.filter-bar label{font-size:.85rem;font-weight:700;color:var(--ink-2)}
+#jobSearch{
+  flex:1 1 210px;min-width:180px;padding:.55rem .85rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.9rem;color:var(--ink);background:#fbfdff;
+}
+#jobSearch:focus{border-color:var(--brand-2);outline-offset:0}
+.chip-group{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .9rem;
+  font-size:.84rem;color:var(--ink-2);font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.job{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;display:grid;gap:.35rem;transition:transform .22s,box-shadow .22s;
+}
+.job:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.job-top{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;justify-content:space-between}
+.job h3{margin:0;font-size:1.02rem}
+.job .pay{color:var(--accent);font-weight:800;font-size:.95rem}
+.job p{color:var(--ink-2);font-size:.9rem;margin:0}
+.job-foot{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.5rem}
+.empty-note{
+  display:none;padding:1.4rem;text-align:center;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* article + like */
+#articles .grid{grid-template-columns:1fr}
+.article-card{display:grid;gap:.6rem}
+.article-img{
+  width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;background:#dce8f2;
+}
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:.7rem}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.36rem .85rem;font-size:.83rem;font-weight:700;
+  color:var(--ink-2);transition:.2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:#ffeaea;border-color:#f0b4b4;color:#c0392b}
+.act.saved{background:var(--accent-soft);border-color:#eec29c;color:#a25a12}
+.act:active{transform:scale(.96)}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 1rem;
+  transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:.95rem 0;font-weight:700;font-size:.98rem;color:var(--ink);
+  list-style:none;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:1.2rem;font-weight:700;color:var(--brand-2);flex:0 0 auto;
+  transition:transform .25s;
+}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:0 0 1rem;color:var(--ink-2);font-size:.93rem}
+
+/* contact */
+.contact-grid{display:grid;gap:1.2rem}
+.contact-box{
+  background:linear-gradient(160deg,#16405f,#1f4d7a);color:#fff;border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+}
+.contact-box h3{color:#fff}
+.contact-box p{color:#cfe0ef;font-size:.93rem}
+.contact-box ul{margin:.8rem 0 0;padding-left:1.1rem;color:#dbe9f5;font-size:.92rem}
+.coverage{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+}
+.coverage ul{margin:0;padding:0;list-style:none;display:grid;gap:.7rem}
+.coverage li{display:flex;gap:.6rem;font-size:.92rem;color:var(--ink-2)}
+.coverage li::before{
+  content:"✓";color:var(--ok);font-weight:800;flex:0 0 auto;
+}
+
+/* footer */
+.site-footer{background:#102a41;color:#b9cddd;padding:2.4rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;gap:1.5rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer a{color:#b9cddd}
+.site-footer a:hover{color:#fff}
+.footer-links{display:grid;gap:.45rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8ea8be;font-size:.82rem;
+}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:88px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.1rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow-lg);
+  max-width:calc(100% - 2rem);text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:16px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;font-weight:800;
+  box-shadow:var(--shadow);display:grid;place-items:center;opacity:0;pointer-events:none;
+  transition:.28s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+@media (min-width:700px){
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  #articles .grid{grid-template-columns:repeat(2,1fr)}
+  .hero-stats{grid-template-columns:repeat(4,1fr)}
+  .contact-grid{grid-template-columns:1.2fr 1fr}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr}
+  .login-card{grid-template-columns:1fr 1fr;align-items:center}
+  .login-card .login-head{grid-column:1/-1}
+}
+@media (min-width:1024px){
+  .nav-toggle{display:none}
+  .main-nav{
+    position:static;display:flex;flex-direction:row;align-items:center;gap:.15rem;
+    background:transparent;border:0;box-shadow:none;padding:0;margin-left:auto;
+  }
+  .main-nav a{border:0;padding:.5rem .8rem;border-radius:8px;font-size:.92rem}
+  .main-nav a:hover{background:var(--brand-soft);color:var(--brand)}
+  .hero{padding:4.2rem 0 4.6rem}
+  .hero-grid{grid-template-columns:1.05fr .95fr;align-items:center;gap:3rem}
+  .steps{grid-template-columns:repeat(4,1fr)}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .login-card{padding:1.5rem;margin-top:-3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="黑光人才网 首页">
+      <span class="logo-mark" aria-hidden="true">黑</span>黑光人才网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#guide">登录指引</a>
+      <a href="#steps">操作步骤</a>
+      <a href="#jobs">在招职位</a>
+      <a href="#articles">行业洞察</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系服务</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-badge"><span class="dot" aria-hidden="true"></span>招聘服务正常运行中</span>
+        <h1 id="heroTitle">黑光人才网官网登录入口，连接影楼、摄影机构与专业人才</h1>
+        <p>黑光人才网官网登录面向摄影师、化妆师、修图师、服装造型助理与影楼运营人员，提供简历管理、职位投递、企业认证与面试沟通等一站式服务。无论你是刚入行的学徒，还是筹备开店的资深从业者，都能在这里找到可信赖的用人单位与清晰的成长路径。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#jobs">查看在招职位</a>
+          <a class="btn btn-ghost" href="#guide">了解登录方式</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>8,600+</b><span>年度在招岗位</span></li>
+          <li><b>3,200+</b><span>认证影楼与机构</span></li>
+          <li><b>62,000+</b><span>活跃专业人才</span></li>
+          <li><b>48 小时</b><span>平均响应时延</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1554048612-b6a482bc67e5?auto=format&fit=crop&w=1200&q=70"
+             alt="摄影棚内摄影师正在调试灯光，为影楼招聘场景准备拍摄" width="1200" height="825" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap login-panel">
+    <div class="login-card">
+      <div class="login-head">
+        <h2>黑光人才网官网登录 · 快速入口说明</h2>
+      </div>
+      <div>
+        <div class="login-tabs" role="tablist" aria-label="登录入口类型">
+          <button class="login-tab" role="tab" id="tabPerson" aria-selected="true" aria-controls="panelPerson">个人求职者</button>
+          <button class="login-tab" role="tab" id="tabCompany" aria-selected="false" aria-controls="panelCompany">企业招聘方</button>
+        </div>
+      </div>
+      <p class="login-hint" id="panelPerson">个人用户：使用手机号与验证码完成黑光人才网官网登录，登录后即可维护作品集、查看投递进度、开启职位订阅提醒。首次登录建议先完善技能标签与常驻城市。</p>
+      <p class="login-hint" id="panelCompany" hidden>企业用户：完成营业执照与门店实景上传审核后，可发布摄影、化妆、门市等岗位，查看候选人简历卡片并邀约面试。建议同时补充团队介绍，提升求职者信任度。</p>
+      <div class="login-actions">
+        <button class="mini-btn" data-toast="已复制登录入口说明，可粘贴到浏览器地址栏">复制入口说明</button>
+        <button class="mini-btn" data-toast="登录帮助文档已准备就绪，请先阅读页面下方常见问题">获取登录帮助</button>
+      </div>
+    </div>
+  </div>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">登录与账号</span>
+        <h2 class="title" id="guideTitle">黑光人才网官网登录前，先弄清这几种入口</h2>
+        <p>同一个账号体系，不同角色对应不同入口。理清入口能显著减少重复注册、简历遗漏与企业审核卡单。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <h3>个人求职入口</h3>
+          <p>适用于摄影师、化妆师、修图师、摄像师、门市顾问、店长及助理岗位求职者。登录后可上传作品集、维护期望薪资与到岗时间，并按城市、薪资、岗位类型订阅新职位提醒。账号长期有效，换城市工作无需重新注册。</p>
+          <div class="card-meta"><span class="tag">手机号登录</span><span class="tag">作品集</span><span class="tag">职位订阅</span></div>
+        </article>
+        <article class="card">
+          <h3>企业招聘入口</h3>
+          <p>影楼、摄影工作室、造型机构与旅拍团队可通过企业入口登录。账号绑定门店主体，支持多门店切换、岗位批量发布、简历标签管理与面试邀约模板，帮助门店在旺季快速补齐人手。</p>
+          <div class="card-meta"><span class="tag">企业认证</span><span class="tag">多门店</span><span class="tag">面试邀约</span></div>
+        </article>
+        <article class="card">
+          <h3>找回密码与账号安全</h3>
+          <p>忘记密码可凭绑定手机号重置，企业账号需由管理员账号发起申请。建议开启二次验证，避免招聘旺季账号被盗用后误发虚假岗位。发现异常登录记录应立即修改密码并联系服务团队。</p>
+          <div class="card-meta"><span class="tag">密码重置</span><span class="tag">二次验证</span><span class="tag">安全提醒</span></div>
+        </article>
+        <article class="card">
+          <h3>登录状态与隐私</h3>
+          <p>黑光人才网官网登录采用加密通道传输，简历中的手机号与作品原图默认仅对已邀约企业可见。求职者可随时切换“公开简历”与“仅投递可见”，也可对指定门店设置屏蔽，减少不必要的打扰。</p>
+          <div class="card-meta"><span class="tag">隐私设置</span><span class="tag">简历可见范围</span></div>
+        </article>
+        <article class="card">
+          <h3>常见登录异常</h3>
+          <p>页面空白多与浏览器缓存或网络代理有关，建议切换网络后刷新；收不到验证码时请检查短信拦截设置；企业账号提示无权限时，通常需要管理员在成员管理中分配岗位发布权限。</p>
+          <div class="card-meta"><span class="tag">验证码</span><span class="tag">权限分配</span></div>
+        </article>
+        <article class="card">
+          <h3>登录后的第一件事</h3>
+          <p>个人用户先补全技能标签与常驻城市，系统推荐会更贴近实际需求；企业用户先发布门店实景与团队介绍，再补充岗位薪酬区间，能明显提高投递量与到面率。</p>
+          <div class="card-meta"><span class="tag">资料完善</span><span class="tag">推荐优化</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps" aria-labelledby="stepsTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">操作步骤</span>
+        <h2 class="title" id="stepsTitle">从黑光人才网官网登录到拿到面试邀约的四步</h2>
+        <p>流程被拆成四个清晰环节，每一步都对应可核对的产出，避免在等待中丢失机会。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>验证并进入账号</h3>
+          <p>选择个人或企业入口，输入手机号获取验证码。首次进入时完成基础资料填写，系统会据此生成初始推荐列表。</p>
+        </div>
+        <div class="step">
+          <h3>完善作品与技能标签</h3>
+          <p>摄影方向建议上传不同风格成片与布光说明；化妆方向补充妆造案例与工具偏好；修图方向标注熟练软件与修图时长。</p>
+        </div>
+        <div class="step">
+          <h3>筛选并投递岗位</h3>
+          <p>按城市、岗位类型、薪资区间与用工形式筛选，投递时附一句到岗时间说明，能让招聘方更快给出反馈。</p>
+        </div>
+        <div class="step">
+          <h3>沟通与面试跟进</h3>
+          <p>在消息中心查看邀约，确认面试时间与试拍安排；面试后可用站内评价记录沟通要点，方便后续复盘与二次联系。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="jobs" aria-labelledby="jobsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">在招职位</span>
+        <h2 class="title" id="jobsTitle">近期摄影化妆与影楼运营在招职位</h2>
+        <p>以下职位示例可搜索与筛选，帮助你快速了解黑光人才网官网登录后的岗位浏览体验。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="jobSearch">搜索职位</label>
+        <input id="jobSearch" type="search" placeholder="输入岗位名称或城市，如：修图师、杭州" autocomplete="off">
+        <div class="chip-group" id="chipGroup" role="group" aria-label="按岗位类别筛选">
+          <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="photo" aria-pressed="false">摄影</button>
+          <button class="chip" data-cat="makeup" aria-pressed="false">化妆造型</button>
+          <button class="chip" data-cat="retouch" aria-pressed="false">后期修图</button>
+          <button class="chip" data-cat="ops" aria-pressed="false">影楼运营</button>
+        </div>
+      </div>
+
+      <div class="grid" id="jobList">
+        <article class="job" data-cat="photo" data-key="杭州 人像摄影师 婚纱 影楼">
+          <div class="job-top"><h3>人像摄影师</h3><span class="pay">8K–15K</span></div>
+          <p>杭州 · 婚纱影楼 · 3 年以上经验，熟悉自然光与棚拍双场景，可独立完成全天拍摄流程。</p>
+          <div class="job-foot"><span class="tag">全职</span><span class="tag">需作品集</span></div>
+        </article>
+        <article class="job" data-cat="makeup" data-key="上海 化妆造型师 新娘 旅拍">
+          <div class="job-top"><h3>新娘化妆造型师</h3><span class="pay">7K–13K</span></div>
+          <p>上海 · 高端新娘机构 · 擅长中式秀禾与韩式裸妆，旺季可接受周末加班并配合外景跟妆。</p>
+          <div class="job-foot"><span class="tag">全职</span><span class="tag">旺季加薪</span></div>
+        </article>
+        <article class="job" data-cat="retouch" data-key="成都 商业修图师 后期 精修">
+          <div class="job-top"><h3>商业修图师</h3><span class="pay">9K–16K</span></div>
+          <p>成都 · 商业摄影工作室 · 熟悉图层蒙版与频率分离，日均精修效率 25 张以上，可远程协作。</p>
+          <div class="job-foot"><span class="tag">全职/远程</span><span class="tag">速度要求</span></div>
+        </article>
+        <article class="job" data-cat="ops" data-key="广州 门店 店长 影楼 运营">
+          <div class="job-top"><h3>影楼门店店长</h3><span class="pay">12K–20K</span></div>
+          <p>广州 · 连锁影楼 · 负责成单转化、团队排班与客户投诉处理，具备 5 年以上门店管理经验。</p>
+          <div class="job-foot"><span class="tag">全职</span><span class="tag">团队管理</span></div>
+        </article>
+        <article class="job" data-cat="photo" data-key="厦门 儿童摄影师 亲子 摄影">
+          <div class="job-top"><h3>儿童摄影师</h3><span class="pay">6K–11K</span></div>
+          <p>厦门 · 亲子影像馆 · 擅长引导低龄儿童情绪，熟悉暖光布景，具备基础修图能力。</p>
+          <div class="job-foot"><span class="tag">全职</span><span class="tag">周末双休</span></div>
+        </article>
+        <article class="job" data-cat="makeup" data-key="西安 造型助理 学徒 影楼">
+          <div class="job-top"><h3>造型助理学徒</h3><span class="pay">4K–6K</span></div>
+          <p>西安 · 综合影楼 · 协助主化妆师完成换装与补妆，提供系统带教与内部晋升通道。</p>
+          <div class="job-foot"><span class="tag">应届可投</span><span class="tag">带教培训</span></div>
+        </article>
+        <article class="job" data-cat="retouch" data-key="南京 短视频剪辑 摄像 后期">
+          <div class="job-top"><h3>短视频摄像剪辑</h3><span class="pay">8K–14K</span></div>
+          <p>南京 · 旅拍团队 · 负责花絮拍摄与成片剪辑，熟悉竖屏节奏与字幕包装，能跟组外出。</p>
+          <div class="job-foot"><span class="tag">全职</span><span class="tag">需出差</span></div>
+        </article>
+        <article class="job" data-cat="ops" data-key="苏州 门市顾问 销售 影楼">
+          <div class="job-top"><h3>门市顾问</h3><span class="pay">7K–13K</span></div>
+          <p>苏州 · 婚纱摄影馆 · 负责到店接待、套餐讲解与订单跟进，底薪加提成，有影楼经验优先。</p>
+          <div class="job-foot"><span class="tag">全职</span><span class="tag">提成制</span></div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配的职位，换个关键词或切换岗位类别试试。</p>
+    </div>
+  </section>
+
+  <section id="articles" aria-labelledby="articlesTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">行业洞察</span>
+        <h2 class="title" id="articlesTitle">影楼与摄影机构招聘观察</h2>
+        <p>结合平台岗位数据整理的观察笔记，帮助求职者与招聘方在黑光人才网官网登录之后，更快判断方向。</p>
+      </div>
+      <div class="grid">
+        <article class="card article-card">
+          <img class="article-img" src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70"
+               alt="化妆师在化妆镜前为模特整理妆容，用于造型岗位招聘观察配图" width="800" height="450" loading="lazy">
+          <h3>造型岗位需求从“会画”转向“会沟通”</h3>
+          <p>近一年新娘与旅拍造型岗位的岗位说明中，对客户沟通、妆面调整与现场节奏把控的描述明显增多。门店更愿意招聘能在拍摄现场快速判断客户偏好的从业者，纯技术型简历的竞争力正在下降。</p>
+          <div class="actions">
+            <button class="act" data-like>👍 点赞 <b>128</b></button>
+            <button class="act" data-save>☆ 收藏</button>
+            <button class="act" data-copy="https://www.heiguangtalent.example/#articles">复制链接</button>
+          </div>
+        </article>
+        <article class="card article-card">
+          <img class="article-img" src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=70"
+               alt="影楼中摄影师指导客户摆姿，用于摄影岗位需求分析配图" width="800" height="450" loading="lazy">
+          <h3>棚拍与自然光双能力的摄影师更受青睐</h3>
+          <p>单一只擅长风格的工作室开始合并执行岗位，能够同时承担棚拍与户外跟拍的摄影师，在排班安排中拥有更高议价空间。具备灯光布置与基础后期能力的复合型人才，投递反馈率通常高出平均线不少。</p>
+          <div class="actions">
+            <button class="act" data-like>👍 点赞 <b>96</b></button>
+            <button class="act" data-save>☆ 收藏</button>
+            <button class="act" data-copy="https://www.heiguangtalent.example/#articles">复制链接</button>
+          </div>
+        </article>
+        <article class="card article-card">
+          <img class="article-img" src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=70"
+               alt="后期修图工作区双屏显示人像精修画面，用于后期岗位趋势配图" width="800" height="450" loading="lazy">
+          <h3>修图岗位向“效率加风格统一”演进</h3>
+          <p>商业客户对成片一致性的要求提升，修图师不仅需要保证单张质量，还要在批量交付中维持色彩与肤质风格统一。掌握预设管理、批量流程与团队协作规范，成为后期岗位的加分项。</p>
+          <div class="actions">
+            <button class="act" data-like>👍 点赞 <b>73</b></button>
+            <button class="act" data-save>☆ 收藏</button>
+            <button class="act" data-copy="https://www.heiguangtalent.example/#articles">复制链接</button>
+          </div>
+        </article>
+        <article class="card article-card">
+          <img class="article-img" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70"
+               alt="门店顾问与客户沟通摄影套餐方案，用于影楼运营岗位分析配图" width="800" height="450" loading="lazy">
+          <h3>门市岗位的留人关键在排班与带教</h3>
+          <p>旺季订单集中时，门市顾问的工作强度直接影响留存。能够提供清晰排班、转岗通道与实战带教的门店，更容易稳定长期员工，也更容易在平台持续获得高质量投递。</p>
+          <div class="actions">
+            <button class="act" data-like>👍 点赞 <b>64</b></button>
+            <button class="act" data-save>☆ 收藏</button>
+            <button class="act" data-copy="https://www.heiguangtalent.example/#articles">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 class="title" id="faqTitle">黑光人才网官网登录常见疑问</h2>
+        <p>点击问题展开答案，若仍未解决，可前往下方联系服务板块。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>收不到验证码怎么办？</summary>
+          <p>请先确认手机号输入无误，检查短信拦截或垃圾箱设置；避免短时间内重复获取，可等待 60 秒后再次发送。若长时间未收到，可切换 Wi-Fi 与移动网络并刷新页面，或使用页面下方的服务通道反馈。</p>
+        </details>
+        <details>
+          <summary>企业账号审核需要多久？</summary>
+          <p>常规审核在 1 个工作日内完成。资料清晰、门店实景与营业执照信息一致时可加快通过。若被退回，通常是因为证照信息与门店名称不一致，按提示补充即可。</p>
+        </details>
+        <details>
+          <summary>投递后多久能收到回复？</summary>
+          <p>多数门店在 48 小时内查看简历。旺季或跨城市岗位可能延迟。建议在消息中心保持通知开启，并在投递时写明到岗时间与可接受拍摄类型。</p>
+        </details>
+        <details>
+          <summary>同一手机号能否切换个人与企业身份？</summary>
+          <p>可以。登录后在账号设置中提交身份切换申请，企业身份需完成主体认证。切换后仍可保留原有简历与作品集数据，不会清空。</p>
+        </details>
+        <details>
+          <summary>简历信息如何避免被无关门店查看？</summary>
+          <p>在隐私设置中选择仅投递可见，或对指定门店设置屏蔽。开启后，未邀约企业将无法查看你的完整联系方式，你的作品集缩略图也会受到保护。</p>
+        </details>
+        <details>
+          <summary>平台是否收取求职费用？</summary>
+          <p>求职过程不收取费用。任何以培训、押金、服装押金等名义要求转账的行为请谨慎核实，并通过官方服务通道反馈，我们将协助处理。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">联系服务</span>
+        <h2 class="title" id="contactTitle">登录与招聘服务支持</h2>
+        <p>无论是账号问题还是招聘策略咨询，都可以通过以下方式与我们取得联系。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-box">
+          <h3>服务通道</h3>
+          <p>工作日 9:00–18:00 提供在线咨询，覆盖登录异常、企业认证、简历优化与岗位合规提示。</p>
+          <ul>
+            <li>账号与登录支持：账号验证、密码重置、身份切换</li>
+            <li>企业招聘支持：岗位发布规范、简历筛选、面试邀约</li>
+            <li>安全与举报：虚假岗位反馈、信息保护处理</li>
+          </ul>
+          <div class="login-actions" style="margin-top:1rem">
+            <button class="btn btn-primary" data-toast="反馈已提交，服务团队会在 1 个工作日内联系你">提交反馈</button>
+            <button class="btn btn-ghost" data-copy="support@heiguangtalent.example">复制邮箱</button>
+          </div>
+        </div>
+        <div class="coverage">
+          <h3>我们重点关注</h3>
+          <ul>
+            <li>登录流程是否顺畅可核对，减少求职者流失</li>
+            <li>岗位信息真实完整，薪酬区间表述清晰</li>
+            <li>简历与作品集隐私可控，联系方式仅在必要时开放</li>
+            <li>企业与求职者双向评价，持续沉淀信任记录</li>
+            <li>地域覆盖婚纱、儿童、证件、商业与旅拍细分场景</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>黑光人才网</h4>
+        <p style="margin:0">面向摄影、化妆造型、后期修图与影楼运营的专业招聘服务平台，致力于让招聘与求职的每一步都清晰可信。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <div class="footer-links">
+          <a href="#guide">黑光人才网官网登录指引</a>
+          <a href="#steps">账号操作步骤</a>
+          <a href="#jobs">在招职位</a>
+          <a href="#articles">行业洞察</a>
+        </div>
+      </div>
+      <div>
+        <h4>服务与帮助</h4>
+        <div class="footer-links">
+          <a href="#faq">常见问题</a>
+          <a href="#contact">联系服务</a>
+          <a href="#top">回到页面顶部</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黑光人才网 · 摄影化妆造型招聘服务平台</span>
+      <span>服务时间 周一至周五 9:00–18:00</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"黑光人才网",
+  "url":"https://www.heiguangtalent.example/",
+  "description":"黑光人才网官网登录入口与使用指南，面向影楼、摄影机构与造型团队，提供简历投递、职位搜索、企业认证与职业发展资讯。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.heiguangtalent.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"黑光人才网",
+    "logo":"https://www.heiguangtalent.example/logo.svg"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  function closeNav(){ nav.classList.remove('open'); toggle.setAttribute('aria-expanded','false'); toggle.setAttribute('aria-label','展开导航菜单'); }
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A') closeNav();
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+  document.querySelectorAll('[data-toast]').forEach(function(btn){
+    btn.addEventListener('click', function(){ toast(btn.getAttribute('data-toast')); });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ toast('链接已复制到剪贴板'); }, function(){ toast('复制失败，请手动复制地址'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+        document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); }catch(e){ toast('复制失败，请手动复制地址'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 登录入口标签切换 */
+  var tabPerson = document.getElementById('tabPerson');
+  var tabCompany = document.getElementById('tabCompany');
+  var panelPerson = document.getElementById('panelPerson');
+  var panelCompany = document.getElementById('panelCompany');
+  function switchTab(which){
+    var isPerson = which === 'person';
+    tabPerson.setAttribute('aria-selected', isPerson ? 'true' : 'false');
+    tabCompany.setAttribute('aria-selected', isPerson ? 'false' : 'true');
+    panelPerson.hidden = !isPerson;
+    panelCompany.hidden = isPerson;
+  }
+  tabPerson.addEventListener('click', function(){ switchTab('person'); });
+  tabCompany.addEventListener('click', function(){ switchTab('company'); });
+
+  /* 职位搜索与标签筛选 */
+  var searchInput = document.getElementById('jobSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip'));
+  var jobs = Array.prototype.slice.call(document.querySelectorAll('#jobList .job'));
+  var emptyNote = document.getElementById('emptyNote');
+  var activeCat = 'all';
+
+  function filterJobs(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    jobs.forEach(function(job){
+      var cat = job.getAttribute('data-cat');
+      var key = (job.getAttribute('data-key') + ' ' + job.textContent).toLowerCase();
+      var matchCat = activeCat === 'all' || cat === activeCat;
+      var matchQ = !q || key.indexOf(q) !== -1;
+      var ok = matchCat && matchQ;
+      job.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyNote.style.display = shown ? 'none' : 'block';
+  }
+  searchInput.addEventListener('input', filterJobs);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeCat = chip.getAttribute('data-cat');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      filterJobs();
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('b');
+      var count = parseInt(num.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        num.textContent = count - 1;
+      } else {
+        btn.classList.add('liked');
+        num.textContent = count + 1;
+      }
+    });
+  });
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        toast('已加入收藏列表');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
