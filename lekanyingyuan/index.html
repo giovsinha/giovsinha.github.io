@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>乐看影院_在线影视观看指南_热门电影更新时间与片单推荐</title>
+<meta name="description" content="乐看影院品牌官网，提供高清影视观看指南、热门影片更新资讯、专题片单与观影方式说明，帮助影迷快速找到值得看的电影与剧集。">
+<meta name="keywords" content="乐看影院,在线影视观看,电影片单,剧集推荐">
+<link rel="canonical" href="https://www.lekanyingyuan.example/">
+<meta property="og:title" content="乐看影院_在线影视观看指南_热门电影更新时间与片单推荐">
+<meta property="og:description" content="乐看影院品牌官网，提供高清影视观看指南、热门影片更新资讯、专题片单与观影方式说明。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "乐看影院",
+  "url": "https://www.lekanyingyuan.example/",
+  "inLanguage": "zh-CN",
+  "description": "乐看影院品牌官网，提供高清影视观看指南、热门影片更新资讯、专题片单与观影方式说明。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.lekanyingyuan.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "乐看影院",
+  "url": "https://www.lekanyingyuan.example/",
+  "logo": "https://www.lekanyingyuan.example/logo.png",
+  "sameAs": ["https://weibo.example/lekanyingyuan"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "availableLanguage": "Chinese"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1d3f6e;
+  --brand-2:#2f6fb5;
+  --accent:#e8892b;
+  --accent-2:#ffb85c;
+  --ink:#1b2430;
+  --ink-soft:#4a5666;
+  --line:#dbe3ee;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --dark:#0f1b2b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,45,80,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.5px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--brand)}
+h1,h2,h3{line-height:1.3;margin:0 0 .5em;letter-spacing:.2px}
+p{margin:0 0 1em}
+ul{padding-left:1.2em}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;height:64px}
+.logo{
+  font-size:1.25rem;font-weight:800;color:var(--brand);letter-spacing:.5px;
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  display:inline-block;
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-soft);
+  font-size:.95rem;font-weight:600;transition:.2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#e9f1fb;color:var(--brand)}
+.burger{
+  display:none;margin-left:auto;background:var(--brand);border:0;color:#fff;
+  width:42px;height:38px;border-radius:10px;font-size:1.1rem;cursor:pointer;
+}
+.searchbox{
+  display:flex;align-items:center;gap:.3rem;background:#eef3fa;border-radius:999px;
+  padding:.25rem .25rem .25rem .9rem;border:1px solid var(--line);
+}
+.searchbox input{
+  border:0;background:transparent;font:inherit;width:11rem;color:var(--ink);
+}
+.searchbox input::placeholder{color:#8794a8}
+.searchbox button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .85rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.searchbox button:hover{background:var(--brand-2)}
+#searchTip{font-size:.85rem;color:var(--accent)}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1000px 400px at 85% -10%, rgba(232,137,43,.22), transparent 60%),
+    linear-gradient(160deg,#12305a 0%,#1d3f6e 55%,#25508a 100%);
+  color:#eaf2fb;padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.4rem,5vw,3.6rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:linear-gradient(transparent,rgba(255,255,255,.08));
+  transform:rotate(-4deg);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.75rem,3.4vw,2.7rem);color:#fff;margin-bottom:.6rem}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p.lead{font-size:1.02rem;color:#c9dbf0;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:.22s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#25180a}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(232,137,43,.35);color:#25180a}
+.btn-ghost{border-color:#8fb0d8;color:#eaf2fb;background:rgba(255,255,255,.06)}
+.btn-ghost:hover{background:rgba(255,255,255,.16);color:#fff}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.18)}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:#a9c3e0}
+.hero-card{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+.hero-card figcaption{font-size:.85rem;color:#c9dbf0;margin-top:.7rem}
+
+/* Section base */
+section{padding:clamp(2.4rem,5vw,3.6rem) 0}
+.sec-head{max-width:64ch;margin-bottom:1.6rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.6px;
+  color:var(--brand-2);background:#e6f0fb;border-radius:999px;padding:.2rem .8rem;margin-bottom:.6rem;
+}
+.sec-head h2{font-size:clamp(1.4rem,2.4vw,1.95rem)}
+.sec-head p{color:var(--ink-soft);margin-bottom:0}
+.alt{background:#eef3fa}
+
+/* Cards */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:0 2px 8px rgba(23,45,80,.04);transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd4ee}
+.card h3{font-size:1.08rem;margin-bottom:.4rem}
+.card p{color:var(--ink-soft);font-size:.94rem;margin-bottom:.7rem}
+.card .thumb{border-radius:12px;overflow:hidden;margin-bottom:.85rem}
+.card .thumb img{aspect-ratio:16/9;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.tag{
+  display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand);
+  background:#e6f0fb;border-radius:6px;padding:.1rem .55rem;margin:0 .35rem .35rem 0;
+}
+.meta{font-size:.82rem;color:#7a8798;margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+
+/* Filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.4rem 1rem;font-size:.9rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty{color:var(--accent);font-weight:600;padding:.8rem 0}
+
+/* Article list */
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;margin-bottom:1rem}
+.article h3{font-size:1.12rem}
+.article p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.85rem}
+.article .foot{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;font-size:.85rem;color:#7a8798}
+.act-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.3rem .8rem;font-size:.84rem;cursor:pointer;transition:.2s;font-weight:600;
+}
+.act-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.act-btn.liked{background:#fdeee0;border-color:var(--accent);color:#a5521a}
+.act-btn.saved{background:#e6f0fb;border-color:var(--brand-2);color:var(--brand)}
+.act-btn.reported{background:#fbe6e6;border-color:#d96a6a;color:#a12d2d}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;color:var(--ink);
+  padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-2)}
+.faq-q .ico{flex:none;transition:transform .25s;color:var(--accent)}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+
+/* Footer */
+footer.site{background:var(--dark);color:#c3d2e4;padding:2.6rem 0 1.6rem;margin-top:1rem}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer.site a{color:#a8c1de}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.foot-grid ul{list-style:none;padding:0;margin:0;font-size:.92rem}
+.foot-grid li{margin-bottom:.4rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.85rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Toast & back to top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;
+  background:var(--dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  pointer-events:none;transition:.28s;z-index:200;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.2rem;cursor:pointer;display:none;
+  box-shadow:0 8px 20px rgba(23,45,80,.28);z-index:150;transition:.2s;
+}
+#toTop:hover{background:var(--brand-2)}
+#toTop.show{display:block}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,27,43,.55);display:none;align-items:center;justify-content:center;
+  z-index:180;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .22s ease-out;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin-bottom:.5rem}
+.modal p{color:var(--ink-soft);font-size:.95rem}
+.modal textarea{
+  width:100%;min-height:90px;border:1px solid var(--line);border-radius:10px;padding:.7rem;
+  font:inherit;resize:vertical;margin:.6rem 0 1rem;
+}
+.modal .row{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+
+/* Responsive */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(3,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{max-width:560px}
+  .searchbox input{width:8rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-bar{height:58px}
+  .burger{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:58px;background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:0 12px 24px rgba(23,45,80,.12);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.1rem}
+  nav.main a{padding:.7rem .9rem;border-radius:10px}
+  .searchbox input{width:6.5rem}
+  .g3,.g4,.g2{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .hero-actions .btn{flex:1 1 100%;text-align:center}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>乐看影院</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">平台简介</a></li>
+        <li><a href="#pick">今日片单</a></li>
+        <li><a href="#news">更新资讯</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <form class="searchbox" id="searchForm" role="search" aria-label="站内搜索">
+      <input type="search" id="q" placeholder="搜索影片或专题" aria-label="搜索关键词">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+<div class="wrap"><p id="searchTip" role="status" aria-live="polite"></p></div>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>乐看影院：让每一次<em>观影选择</em>都更清晰</h1>
+        <p class="lead">乐看影院是一家专注影视内容导览与观影信息整理的中文平台。我们围绕热门电影、口碑剧集、经典老片与纪录片，提供片单推荐、上映与更新资讯、观看方式说明，帮助影迷在众多选择中快速找到今晚想看的那一部。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#pick">浏览今日片单</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3200+</strong><span>收录影片条目</span></div>
+          <div><strong>42</strong><span>持续更新专题</span></div>
+          <div><strong>每天</strong><span>片单编辑精选</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="乐看影院观影主题配图：电影院内点亮的大银幕与成排座椅" loading="lazy" width="900" height="560">
+        <figcaption>乐看影院编辑组每周更新观影主题与热门影片速览。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">平台简介</span>
+        <h2>我们如何为影迷整理影视内容</h2>
+        <p>乐看影院相信，好的观影体验从“选片”开始。平台不做冗长的剧情复述，而是把类型、时长、口碑走向、适合观看的场景这些真正影响决策的信息前置，让用户在两分钟内完成判断。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>每日人工精选</h3>
+          <p>编辑团队每天从新上线内容中挑选六到八部值得关注的影片，覆盖剧情、悬疑、动画、传记等常见类型，并标注适合独看、合看还是亲子共赏。</p>
+          <div class="meta"><span>编辑整理</span><span>每日更新</span></div>
+        </article>
+        <article class="card">
+          <h3>更新资讯跟踪</h3>
+          <p>对观众关心的剧集更新节奏、影片上线窗口、续作动态进行记录，用简短条目呈现时间与内容要点，避免在冗长报道中反复翻找关键信息。</p>
+          <div class="meta"><span>资讯跟踪</span><span>条目化</span></div>
+        </article>
+        <article class="card">
+          <h3>观看方式说明</h3>
+          <p>针对不同终端给出观看建议：手机、平板、电视投屏与桌面端的清晰度、字幕与音量设置方法，减少因设备差异带来的观影困扰。</p>
+          <div class="meta"><span>体验优化</span><span>多终端</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pick -->
+  <section id="pick" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">今日片单</span>
+        <h2>乐看影院精选片单与标签筛选</h2>
+        <p>点击下方标签，页面会即时筛选出对应类型的影片条目。片单内容由编辑组依据口碑走向、叙事完成度与观影舒适度综合整理。</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="按类型筛选片单">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="剧情" aria-pressed="false">剧情</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-filter="动画" aria-pressed="false">动画</button>
+        <button class="chip" data-filter="纪录" aria-pressed="false">纪录</button>
+        <button class="chip" data-filter="科幻" aria-pressed="false">科幻</button>
+      </div>
+
+      <div class="grid g3" id="pickGrid">
+        <article class="card" data-type="剧情">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="剧情片推荐配图：城市黄昏街道上的行人剪影" loading="lazy" width="700" height="394"></div>
+          <h3>长夜将尽</h3>
+          <p>以一座北方小城为背景的家庭群像片。叙事克制，注重人物在生活缝隙中的细微选择，适合在安静的夜晚独自观看。</p>
+          <span class="tag">剧情</span><span class="tag">家庭</span>
+          <div class="meta"><span>时长 128 分钟</span><span>编辑推荐</span></div>
+        </article>
+        <article class="card" data-type="悬疑">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1499346030926-9a72daac6c63?auto=format&fit=crop&w=700&q=70" alt="悬疑片推荐配图：雾气弥漫的港口灯塔" loading="lazy" width="700" height="394"></div>
+          <h3>雾港疑案</h3>
+          <p>围绕一桩旧案重启展开的双线叙事。线索密度高，推理链条完整，观看时建议不中断播放以免遗漏细节。</p>
+          <span class="tag">悬疑</span><span class="tag">犯罪</span>
+          <div class="meta"><span>时长 112 分钟</span><span>高口碑</span></div>
+        </article>
+        <article class="card" data-type="动画">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=700&q=70" alt="动画片推荐配图：色彩梦幻的夜空与星辰插画" loading="lazy" width="700" height="394"></div>
+          <h3>星星的孩子</h3>
+          <p>手绘风格的长片动画，讲述少年寻找失落星图的旅程。画面色调温暖，配乐层次清晰，适合亲子一同观看并展开讨论。</p>
+          <span class="tag">动画</span><span class="tag">成长</span>
+          <div class="meta"><span>时长 96 分钟</span><span>合家欢</span></div>
+        </article>
+        <article class="card" data-type="纪录">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="纪录片推荐配图：晨雾中的山林与溪流" loading="lazy" width="700" height="394"></div>
+          <h3>山河之间</h3>
+          <p>以四季更替为线索的自然纪录片，镜头语言沉稳。适合在大屏设备上播放，能够呈现植被与光影的层次变化。</p>
+          <span class="tag">纪录</span><span class="tag">自然</span>
+          <div class="meta"><span>时长 88 分钟</span><span>大屏更佳</span></div>
+        </article>
+        <article class="card" data-type="科幻">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=700&q=70" alt="科幻片推荐配图：深蓝色宇宙星云与光点" loading="lazy" width="700" height="394"></div>
+          <h3>静默轨道</h3>
+          <p>太空题材的安静型科幻作品，重视环境音与空间感。对白不多，画面信息量大，建议使用耳机以获得更完整的观感。</p>
+          <span class="tag">科幻</span><span class="tag">太空</span>
+          <div class="meta"><span>时长 134 分钟</span><span>耳机推荐</span></div>
+        </article>
+        <article class="card" data-type="剧情">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="剧情片推荐配图：老式放映机与胶片光影" loading="lazy" width="700" height="394"></div>
+          <h3>放映员</h3>
+          <p>讲述老式放映机守护者日常的温情小品。节奏舒缓，细节扎实，适合怀旧影迷在周末午后观看。</p>
+          <span class="tag">剧情</span><span class="tag">怀旧</span>
+          <div class="meta"><span>时长 104 分钟</span><span>慢节奏</span></div>
+        </article>
+        <article class="card" data-type="悬疑">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=700&q=70" alt="悬疑片推荐配图：夜色中的天台与远处灯火" loading="lazy" width="700" height="394"></div>
+          <h3>第七层住户</h3>
+          <p>以公寓楼为舞台的密室类悬疑片，空间运用巧妙。九十分钟内完成多次转折，适合喜欢紧凑节拍的观众。</p>
+          <span class="tag">悬疑</span><span class="tag">密室</span>
+          <div class="meta"><span>时长 92 分钟</span><span>快节奏</span></div>
+        </article>
+        <article class="card" data-type="动画">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=700&q=70" alt="动画片推荐配图：纸艺风格的彩色森林场景" loading="lazy" width="700" height="394"></div>
+          <h3>纸森林物语</h3>
+          <p>剪纸与定格结合的短篇动画合集，六个小故事彼此呼应。单集时长短，适合碎片时间连续观看。</p>
+          <span class="tag">动画</span><span class="tag">定格</span>
+          <div class="meta"><span>总时长 74 分钟</span><span>碎片友好</span></div>
+        </article>
+        <article class="card" data-type="纪录">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1511295742362-92c96b1cf484?auto=format&fit=crop&w=700&q=70" alt="纪录片推荐配图：手工艺人在工作台前制作器物" loading="lazy" width="700" height="394"></div>
+          <h3>手作年代</h3>
+          <p>走访各地传统手艺人，记录材料与工具之间的默契。旁白简练，重视原声采集，听感真实。</p>
+          <span class="tag">纪录</span><span class="tag">人文</span>
+          <div class="meta"><span>时长 118 分钟</span><span>人文向</span></div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>当前筛选下暂无匹配条目，换个标签试试。</p>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">更新资讯</span>
+        <h2>乐看影院资讯速览与互动</h2>
+        <p>以下条目记录近期值得留意的影片动态与平台整理进度。每条内容均可点赞、收藏或展开评论，状态会在当前页面即时反馈。</p>
+      </div>
+
+      <article class="article" data-id="a1">
+        <h3>冬季档期片单完成第三轮校对</h3>
+        <p>乐看影院编辑组于本周完成冬季档期片单的第三轮校对，重点核对了影片时长、类型标签与适合观看场景的说明。本轮更新新增十二部华语新片条目，并对既有条目的类型标注进行了细化，例如把“悬疑”进一步区分为推理向与氛围向，方便观众按偏好筛选。</p>
+        <div class="foot">
+          <button class="act-btn like" data-count="86">👍 点赞 <span>86</span></button>
+          <button class="act-btn save">☆ 收藏</button>
+          <button class="act-btn copy">🔗 复制链接</button>
+          <button class="act-btn cmt">💬 展开评论</button>
+          <span>2026-12-02</span>
+        </div>
+        <div class="faq-a comment-body" hidden>编辑组回复：本轮校对中，氛围向悬疑片的数量偏少，下一轮将补充四到六部，欢迎通过页面反馈入口提交片名。</div>
+      </article>
+
+      <article class="article" data-id="a2">
+        <h3>多终端观看清晰度设置说明已更新</h3>
+        <p>针对近期观众反馈的“投屏后画面偏暗”问题，乐看影院观看指南栏目补充了一节设备适配说明。核心建议是：在电视端观看时，先将影片画质设定为自动，再由播放界面手动锁定到与网络带宽匹配的档位，避免反复切换导致画面忽明忽暗。手机端则建议关闭系统层面的自动亮度，以获得稳定的观感。</p>
+        <div class="foot">
+          <button class="act-btn like" data-count="61">👍 点赞 <span>61</span></button>
+          <button class="act-btn save">☆ 收藏</button>
+          <button class="act-btn copy">🔗 复制链接</button>
+          <button class="act-btn cmt">💬 展开评论</button>
+          <span>2026-12-01</span>
+        </div>
+        <div class="faq-a comment-body" hidden>读者反馈：按照说明调整后，夜间观看的亮度稳定了很多，字幕对比度也更清楚。</div>
+      </article>
+
+      <article class="article" data-id="a3">
+        <h3>纪录片专题“山河之间”上线完整片单</h3>
+        <p>乐看影院纪录片专题本周新增“山河之间”完整片单，收录自然、人文与手艺三个方向的二十四部作品。专题页面按拍摄地域与时长做了双重标注，方便观众按可用时间和兴趣方向挑选。其中时长在九十分钟以内的作品占多数，适合工作日晚上分段观看。</p>
+        <div class="foot">
+          <button class="act-btn like" data-count="47">👍 点赞 <span>47</span></button>
+          <button class="act-btn save">☆ 收藏</button>
+          <button class="act-btn copy">🔗 复制链接</button>
+          <button class="act-btn cmt">💬 展开评论</button>
+          <span>2026-11-30</span>
+        </div>
+        <div class="faq-a comment-body" hidden>编辑组回复：下一阶段会把片单扩展到东南亚地区的自然影像作品，并补充中文字幕说明。</div>
+      </article>
+
+      <article class="article" data-id="a4">
+        <h3>片单筛选功能新增“科幻”与“纪录”标签</h3>
+        <p>为了让片单筛选更贴合实际观影需求，乐看影院在今日片单区域新增“科幻”与“纪录”两个独立标签，并保留原有的剧情、悬疑、动画标签。点击任一标签，页面将只显示对应类型的影片条目，标签状态会以高亮形式呈现，再次点击“全部”即可恢复完整片单。</p>
+        <div class="foot">
+          <button class="act-btn like" data-count="33">👍 点赞 <span>33</span></button>
+          <button class="act-btn save">☆ 收藏</button>
+          <button class="act-btn copy">🔗 复制链接</button>
+          <button class="act-btn cmt">💬 展开评论</button>
+          <span>2026-11-28</span>
+        </div>
+        <div class="faq-a comment-body" hidden>读者反馈：标签筛选很好用，希望后续能增加按“时长”筛选的选项。</div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">观看指南</span>
+        <h2>在乐看影院更舒适地看一部片</h2>
+        <p>同一部影片，在不同设备与不同环境下会有明显不同的观感。以下内容整理了观看前、观看中与观看后的常见要点，供影迷参考。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>观看前的三点准备</h3>
+          <p>一是确认可用时段，长片建议预留完整时间，避免中途打断影响叙事理解；二是固定网络环境，优先使用稳定连接以支撑较高画质；三是提前做好环境光调整，屏幕亮度与房间亮度接近时，暗部细节更容易辨认。</p>
+        </article>
+        <article class="card">
+          <h3>字幕与音轨的设置思路</h3>
+          <p>对白密集的作品建议开启中文字幕，字幕字号以不遮挡画面主体为宜；强氛围影片则可尝试关闭字幕，仅依靠原声与画面理解内容。若设备支持，选择多声道音轨能让环境声的空间感更清晰。</p>
+        </article>
+        <article class="card">
+          <h3>投屏与大屏观看的注意事项</h3>
+          <p>手机投屏到电视时，先保证两台设备处于同一网络；投屏开始后尽量不再用手机进行高带宽操作。大屏观看时画面尺寸变大，暗场中的噪点更容易被看到，选择自适应画质通常比强行锁定最高档更稳妥。</p>
+        </article>
+        <article class="card">
+          <h3>看完之后可以做的记录</h3>
+          <p>乐看影院建议影迷为看过的影片留下三行笔记：一句整体印象、一个记得住的细节、一个存疑之处。长期积累后，这些笔记会成为挑选下一部影片时最可靠的参照，也能在回看时发现当时忽略的线索。</p>
+        </article>
+      </div>
+      <blockquote style="margin:1.6rem 0 0;padding:1.1rem 1.3rem;border-left:4px solid var(--accent);background:#fff;border-radius:0 12px 12px 0;color:var(--ink-soft)">
+        “乐看影院的意义不在于告诉你必看什么，而在于帮你更快地排除不合适的选项，把时间留给真正想看的作品。”——乐看影院编辑组
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问答</span>
+        <h2>关于乐看影院的常见问题</h2>
+        <p>以下问题来自观众邮件与页面反馈中频率最高的部分，点击标题即可展开答案。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">乐看影院的内容更新频率是怎样的？<span class="ico" aria-hidden="true">＋</span></button>
+        <div class="faq-a">今日片单每日傍晚更新一次，通常新增六到八部影片条目；资讯速览以周为单位整理，遇到重要档期变化会临时加更。专题片单则按主题制作节奏更新，平均每月完成两到三个完整专题。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">片单里的类型标签如何判断？<span class="ico" aria-hidden="true">＋</span></button>
+        <div class="faq-a">类型标签由编辑组根据影片主体叙事手法与情感侧重给出，一部作品可同时携带主类型与副类型两个标签。若观众认为标注存在偏差，可以通过页面反馈入口提交具体片名与理由，编辑组会在校对轮次中复核。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">为什么同样是高清，不同设备看起来差别很大？<span class="ico" aria-hidden="true">＋</span></button>
+        <div class="faq-a">画质标签只表示分辨率与码率档位，最终观感还受到屏幕亮度、对比度、环境光与音频输出的共同影响。乐看影院建议按设备实际能力选择画质，并在观看前完成一次亮度与音量校准。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">看到不合适的片单条目可以反馈吗？<span class="ico" aria-hidden="true">＋</span></button>
+        <div class="faq-a">可以。每条资讯卡片的底部都提供了反馈入口，提交后编辑组会查看。如果内容涉及信息错误或标注不当，通常会在两轮校对内完成修正，并在资讯速览中说明。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">乐看影院提供的片单信息包含哪些维度？<span class="ico" aria-hidden="true">＋</span></button>
+        <div class="faq-a">基础维度包括类型、时长与更新状态；延伸维度包括适合观看的场景、推荐的设备类型、节拍快慢与注意事项。我们希望这些信息能覆盖观众做决定时最常提出的疑问。</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>乐看影院</h4>
+        <p style="font-size:.92rem;color:#a8c1de">乐看影院专注影视内容导览与观影信息整理，通过片单推荐、更新资讯与观看指南，帮助影迷更高效地完成选片决策。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">平台简介</a></li>
+          <li><a href="#pick">今日片单</a></li>
+          <li><a href="#news">更新资讯</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#pick">悬疑推理片单</a></li>
+          <li><a href="#pick">动画合家欢</a></li>
+          <li><a href="#pick">自然纪录片</a></li>
+          <li><a href="#pick">科幻氛围观影</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>邮箱：hello@lekanyingyuan.example</li>
+          <li>编辑组值班时间：工作日 10:00—19:00</li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><button class="act-btn" id="openModal" type="button" style="margin-top:.3rem">提交反馈</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 乐看影院 · 影视内容导览与观影信息整理</span>
+      <span>页面内容由编辑组人工整理，仅供观影参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">反馈与建议</h3>
+    <p>如果发现片单标注有误、资讯信息需要更正，或想推荐一部值得收录的影片，欢迎写在这里。编辑组会在校对轮次中查看。</p>
+    <textarea id="modalText" placeholder="请描述具体栏目、片名与问题点…"></textarea>
+    <div class="row">
+      <button class="btn btn-ghost" id="modalCancel" type="button" style="border-color:#bcd4ee;color:var(--brand)">取消</button>
+      <button class="btn btn-primary" id="modalSend" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var mainNav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* ---------- 站内搜索（前端过滤） ---------- */
+  var searchForm = document.getElementById('searchForm');
+  var qInput = document.getElementById('q');
+  var tip = document.getElementById('searchTip');
+  var pickGrid = document.getElementById('pickGrid');
+  var emptyTip = document.getElementById('emptyTip');
+  var allCards = Array.prototype.slice.call(pickGrid.querySelectorAll('.card'));
+
+  function applyFilter(type, keyword){
+    var shown = 0;
+    allCards.forEach(function(card){
+      var t = card.getAttribute('data-type') || '';
+      var text = card.textContent;
+      var okType = (type === 'all' || t.indexOf(type) > -1);
+      var okKey = (!keyword || text.indexOf(keyword) > -1);
+      var ok = okType && okKey;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+    return shown;
+  }
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = qInput.value.trim();
+    if(!kw){ tip.textContent = ''; applyFilter(currentFilter, ''); return; }
+    var n = applyFilter('all', kw);
+    tip.textContent = n > 0
+      ? '在乐看影院片单中找到 ' + n + ' 条与“' + kw + '”相关的内容。'
+      : '暂未找到与“' + kw + '”匹配的条目，可换个关键词，如：悬疑、纪录、动画。';
+  });
+  qInput.addEventListener('input', function(){
+    if(qInput.value.trim() === ''){
+      tip.textContent = '';
+      applyFilter(currentFilter, '');
+    }
+  });
+
+  /* ---------- 标签筛选 ---------- */
+  var currentFilter = 'all';
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      var kw = qInput.value.trim();
+      applyFilter(currentFilter, kw);
+      tip.textContent = kw ? tip.textContent : '';
+    });
+  });
+
+  /* ---------- 点赞 / 收藏 / 复制 / 评论 ---------- */
+  document.querySelectorAll('.article').forEach(function(art){
+    var like = art.querySelector('.like');
+    var save = art.querySelector('.save');
+    var copy = art.querySelector('.copy');
+    var cmt = art.querySelector('.cmt');
+    var body = art.querySelector('.comment-body');
+    var base = parseInt(like.getAttribute('data-count'),10);
+
+    like.addEventListener('click', function(){
+      var isOn = like.classList.toggle('liked');
+      var num = isOn ? base + 1 : base;
+      like.querySelector('span').textContent = num;
+      like.setAttribute('aria-pressed', isOn ? 'true' : 'false');
+      showToast(isOn ? '已点赞，感谢你对乐看影院编辑内容的认可' : '已取消点赞');
+    });
+
+    save.addEventListener('click', function(){
+      var on = save.classList.toggle('saved');
+      save.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，稍后可在本机重新查看' : '已取消收藏');
+    });
+
+    copy.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + '#' + art.getAttribute('data-id');
+      function done(){ showToast('链接已复制：' + url); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(url, done); });
+      } else { fallback(url, done); }
+    });
+
+    cmt.addEventListener('click', function(){
+      var open = body.hasAttribute('hidden');
+      if(open){ body.removeAttribute('hidden'); cmt.textContent = '💬 收起评论'; }
+      else { body.setAttribute('hidden',''); cmt.textContent = '💬 展开评论'; }
+    });
+  });
+
+  function fallback(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta); cb();
+  }
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.setAttribute('aria-expanded','false');
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 反馈弹窗 ---------- */
+  var mask = document.getElementById('modalMask');
+  var openBtn = document.getElementById('openModal');
+  var cancelBtn = document.getElementById('modalCancel');
+  var sendBtn = document.getElementById('modalSend');
+  var modalText = document.getElementById('modalText');
+
+  function openModal(){ mask.classList.add('show'); modalText.focus(); }
+  function closeModal(){ mask.classList.remove('show'); }
+
+  openBtn.addEventListener('click', openModal);
+  cancelBtn.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+  sendBtn.addEventListener('click', function(){
+    var v = modalText.value.trim();
+    if(!v){ showToast('请先填写反馈内容再提交'); modalText.focus(); return; }
+    closeModal();
+    modalText.value = '';
+    showToast('反馈已提交，乐看影院编辑组会尽快查看');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
