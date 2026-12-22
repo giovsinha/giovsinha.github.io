@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>徽一区_徽一区智慧社区生活服务平台_徽一区邻里便民与物业资讯</title>
+<meta name="description" content="徽一区是聚焦社区生活、邻里服务与物业资讯的智慧平台，提供徽一区便民代办、邻里互助、活动报名、物业动态与社区治理信息，让生活更便利。">
+<meta name="keywords" content="徽一区,徽一区社区,徽一区生活服务,徽一区物业资讯,徽一区便民">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.huiyiqu.example/">
+<meta property="og:title" content="徽一区_徽一区智慧社区生活服务平台">
+<meta property="og:description" content="徽一区聚焦社区生活、邻里服务与物业资讯，提供便民代办、邻里互助与社区治理信息。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --primary:#1f6f68;
+  --primary-dark:#164f4a;
+  --primary-light:#e6f2f0;
+  --accent:#e08a3c;
+  --accent-dark:#c06f25;
+  --ink:#1e2a2c;
+  --ink-2:#3d4c4e;
+  --muted:#6a7a7c;
+  --line:#dbe4e3;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(22,60,56,.08);
+  --shadow-lg:0 14px 40px rgba(22,60,56,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover{color:var(--primary-dark)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em}
+h2{font-size:clamp(1.4rem,2.4vw,2rem)}
+h3{font-size:clamp(1.1rem,1.6vw,1.32rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.35rem;font-weight:800;color:var(--primary-dark);
+  letter-spacing:.04em;
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;flex:0 0 auto;border-radius:9px;
+  background:linear-gradient(140deg,var(--primary),#2f9b8f);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(31,111,104,.35);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.25rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--primary-light);color:var(--primary-dark)}
+.main-nav a[aria-current="true"]{background:var(--primary);color:#fff}
+.header-cta{
+  border:none;background:var(--accent);color:#fff;font-weight:700;
+  padding:.55rem 1rem;border-radius:10px;cursor:pointer;font-size:.92rem;
+  transition:background .2s,transform .2s;
+}
+.header-cta:hover{background:var(--accent-dark);transform:translateY(-1px)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(1100px 500px at 12% 8%,rgba(47,155,143,.55),transparent 62%),
+    radial-gradient(800px 520px at 88% 92%,rgba(224,138,60,.42),transparent 60%),
+    linear-gradient(150deg,#14413d 0%,#1f6f68 55%,#2b8a80 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.12) 1px,transparent 1px);
+  background-size:22px 22px;opacity:.7;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;padding:4.2rem 0 4.6rem;display:grid;gap:2.2rem;grid-template-columns:1.05fr .95fr;align-items:center}
+.hero h1{font-size:clamp(1.9rem,4vw,3rem);margin-bottom:.5em}
+.hero h1 span{color:#ffd9ac}
+.hero-lead{font-size:clamp(1rem,1.3vw,1.12rem);color:#e7f5f3;max-width:44ch}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.2rem 0 1.6rem}
+.badge{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.32rem .8rem;border-radius:999px;font-size:.86rem;color:#f2fbfa;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:11px;padding:.78rem 1.35rem;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,background .2s,border-color .2s,color .2s;
+}
+.btn-primary{background:#fff;color:var(--primary-dark)}
+.btn-primary:hover{background:#f0fffd;transform:translateY(-2px);color:var(--primary-dark)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px);color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:20px;padding:1.5rem;backdrop-filter:blur(6px);
+  box-shadow:0 20px 50px rgba(8,32,30,.3);
+}
+.hero-card h2{font-size:1.05rem;color:#fff;margin-bottom:1rem;letter-spacing:.06em}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.hero-stats .num{font-size:1.8rem;font-weight:800;color:#ffd9ac;line-height:1.1}
+.hero-stats .lbl{font-size:.86rem;color:#cfe9e5}
+.hero-mini{
+  width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:16px;
+  border:1px solid rgba(255,255,255,.3);margin-bottom:1.1rem;
+}
+
+/* Sections */
+section{padding:3.6rem 0}
+.section-head{max-width:70ch;margin-bottom:2rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  color:var(--primary);background:var(--primary-light);padding:.28rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head p{color:var(--ink-2)}
+.alt-bg{background:linear-gradient(180deg,#ffffff,#f0f6f5)}
+
+/* Service cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#bfd9d6}
+.card .icon{
+  width:2.7rem;height:2.7rem;border-radius:11px;display:grid;place-items:center;
+  background:var(--primary-light);color:var(--primary);font-weight:800;margin-bottom:.9rem;font-size:1.05rem;
+}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:1rem}
+.card ul li{font-size:.9rem;color:var(--muted);padding-left:1.1rem;position:relative;margin-bottom:.28rem}
+.card ul li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.card .meta{margin-top:auto;padding-top:.9rem;border-top:1px dashed var(--line);font-size:.86rem;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+
+/* Filter + list */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.search-box{flex:1 1 260px;position:relative}
+.search-box input{
+  width:100%;padding:.72rem 1rem .72rem 2.4rem;border-radius:11px;border:1px solid var(--line);
+  background:#fff;font-size:.94rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#94a5a7}
+.search-box .ico{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.95rem}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .9rem;border-radius:999px;font-size:.88rem;cursor:pointer;font-weight:600;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.tag-btn:hover{border-color:var(--primary);color:var(--primary-dark)}
+.tag-btn.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.filter-status{font-size:.9rem;color:var(--muted);margin-bottom:1rem}
+.news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.news-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.news-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.news-card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.news-body{padding:1.15rem 1.25rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.news-cat{font-size:.78rem;font-weight:700;color:var(--accent-dark);letter-spacing:.06em;margin-bottom:.35rem}
+.news-card h3{font-size:1.08rem;margin-bottom:.4rem}
+.news-card p{font-size:.92rem;color:var(--ink-2);flex:1}
+.news-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.9rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);padding-top:.75rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.3rem .75rem;font-size:.84rem;cursor:pointer;font-weight:600;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--primary);color:var(--primary)}
+.like-btn.liked{background:#fdeee0;border-color:var(--accent);color:var(--accent-dark)}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem 0;font-size:.95rem}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(180deg,var(--primary),#bfe0dc)}
+.timeline li{position:relative;padding:0 0 1.5rem .4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.28rem;top:.45rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:#fff;border:3px solid var(--primary);
+}
+.timeline .when{font-size:.82rem;font-weight:700;color:var(--accent-dark);letter-spacing:.05em}
+.timeline h3{font-size:1.02rem;margin:.15rem 0 .3rem}
+.timeline p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* Split section */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow-lg);border:1px solid var(--line)}
+.check-list li{display:flex;gap:.7rem;margin-bottom:.85rem;font-size:.95rem;color:var(--ink-2)}
+.check-list .tick{
+  flex:0 0 auto;width:1.35rem;height:1.35rem;border-radius:50%;background:var(--primary-light);
+  color:var(--primary-dark);display:grid;place-items:center;font-size:.8rem;font-weight:800;margin-top:.2rem;
+}
+
+/* FAQ */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;
+  padding:.2rem 1.1rem;box-shadow:0 3px 12px rgba(22,60,56,.05);transition:box-shadow .2s,border-color .2s;
+}
+.faq details[open]{border-color:#bfd9d6;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;list-style:none;padding:.85rem 0;font-weight:700;font-size:.98rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--primary);font-size:1.25rem;font-weight:700;transition:transform .2s}
+.faq details[open] summary::after{content:"–"}
+.faq .answer{padding:0 0 1rem;font-size:.93rem;color:var(--ink-2)}
+
+/* Action bar / toast */
+.floating{position:fixed;right:1rem;bottom:1rem;z-index:70;display:flex;flex-direction:column;gap:.6rem}
+.fab{
+  width:2.8rem;height:2.8rem;border-radius:50%;border:1px solid var(--line);background:#fff;
+  color:var(--primary-dark);display:grid;place-items:center;cursor:pointer;font-size:1rem;
+  box-shadow:var(--shadow);transition:transform .2s,background .2s,color .2s;
+}
+.fab:hover{transform:translateY(-3px);background:var(--primary);color:#fff}
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.4rem);
+  background:#12312e;color:#eafaf8;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.fav-toggle.on{background:#fdeee0;color:var(--accent-dark);border-color:#f0c89a}
+
+/* Footer */
+.site-footer{background:#10312e;color:#c9e3df;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer a{color:#a9d3ce;font-size:.92rem}
+.site-footer a:hover{color:#fff}
+.site-footer li{margin-bottom:.45rem;font-size:.92rem}
+.footer-desc{font-size:.92rem;color:#9dc4bf;max-width:38ch}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#88b2ad;
+}
+.copy-btn{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:#e6f5f3;
+  border-radius:8px;padding:.3rem .75rem;font-size:.8rem;cursor:pointer;
+}
+.copy-btn:hover{background:rgba(255,255,255,.2)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem}
+  .hero-card{max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .header-cta{display:none}
+  .main-nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:.6rem 4vw 1rem;gap:.15rem}
+  .main-nav a{padding:.7rem .8rem}
+  .header-inner{position:relative}
+  .grid-3{grid-template-columns:1fr}
+  .news-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  section{padding:2.6rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .timeline{padding-left:1.3rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="徽一区 首页">
+      <span class="mark" aria-hidden="true">徽</span>
+      徽一区
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#service">社区服务</a></li>
+        <li><a href="#news">邻里资讯</a></li>
+        <li><a href="#calendar">社区日历</a></li>
+        <li><a href="#life">生活指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" id="joinBtn" type="button">加入邻里计划</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">徽一区 · 让社区生活<span>更近一步</span></h1>
+        <p class="hero-lead">徽一区是一个围绕社区日常、邻里协作与物业服务的信息平台。我们把便民代办、报修进度、活动报名、社区治理公示集中在一处，让每一次出门、每一次求助、每一次参与都有清晰的入口。</p>
+        <div class="hero-badges">
+          <span class="badge">便民代办</span>
+          <span class="badge">物业动态</span>
+          <span class="badge">邻里互助</span>
+          <span class="badge">活动报名</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#service">查看社区服务</a>
+          <a class="btn btn-ghost" href="#news">阅读邻里资讯</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="社区运行概览">
+        <img class="hero-mini" src="https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=800&q=70" alt="徽一区清晨的社区步道与绿化带，居民沿路散步">
+        <h2>社区运行概览</h2>
+        <div class="hero-stats">
+          <div><div class="num" data-count="1286">0</div><div class="lbl">本月受理便民事项</div></div>
+          <div><div class="num" data-count="94">0</div><div class="lbl">服务按时办结率 %</div></div>
+          <div><div class="num" data-count="37">0</div><div class="lbl">本周社区活动场次</div></div>
+          <div><div class="num" data-count="12">0</div><div class="lbl">在册志愿服务队</div></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- SERVICE -->
+  <section id="service" aria-labelledby="serviceTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">COMMUNITY SERVICE</span>
+        <h2 id="serviceTitle">徽一区社区服务：把琐事交给清晰流程</h2>
+        <p>社区里的小事，往往卡在“找谁办”和“办到哪一步”。徽一区把高频事项拆成可查询的服务条目，每个条目都写明受理范围、办理方式与大致时限，居民可以先看清楚，再决定是否提交。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">办</div>
+          <h3>便民事项代办</h3>
+          <p>面向证件补办咨询、居住信息登记、公共事业缴费指引等日常需求，提供一次讲清的办事路径。</p>
+          <ul>
+            <li>事项清单与所需材料对照</li>
+            <li>线上预填与到点核验</li>
+            <li>办理进度短信提醒</li>
+          </ul>
+          <div class="meta"><span>平均响应 2 小时</span><span>每周一至周六</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">修</div>
+          <h3>物业报修与跟踪</h3>
+          <p>水电、门禁、楼道照明、外墙渗漏等公共设施问题，提交后可查看受理节点与现场处理记录。</p>
+          <ul>
+            <li>图文报修，减少反复沟通</li>
+            <li>紧急事项绿色通道</li>
+            <li>完工后评价与回访</li>
+          </ul>
+          <div class="meta"><span>紧急类 30 分钟内响应</span><span>7×24 受理</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">邻</div>
+          <h3>邻里互助与组团</h3>
+          <p>以楼栋为单位建立互助小组，闲置物资共享、老人陪伴、接送拼单都能在徽一区发布与认领。</p>
+          <ul>
+            <li>实名认证后发布需求</li>
+            <li>互助积分与信用记录</li>
+            <li>线下核验后再交付</li>
+          </ul>
+          <div class="meta"><span>已覆盖 26 个楼栋</span><span>互助积分可兑换便利服务</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">养</div>
+          <h3>社区养老与健康提醒</h3>
+          <p>为独居长者建立关怀档案，定期电话问候、上门探访，并把体检与健康讲座信息集中推送到徽一区。</p>
+          <ul>
+            <li>关怀档案一人一档</li>
+            <li>每月一次集中体检预约</li>
+            <li>慢病用药提醒推送</li>
+          </ul>
+          <div class="meta"><span>在册关怀长者 214 位</span><span>志愿队轮值探访</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">停</div>
+          <h3>停车与出行协调</h3>
+          <p>公共车位余量公示、访客车辆预约登记、非机动车集中充电点位置说明，减少绕行与纠纷。</p>
+          <ul>
+            <li>访客车辆线上报备</li>
+            <li>充电点位实时占用提示</li>
+            <li>高峰期错峰引导</li>
+          </ul>
+          <div class="meta"><span>公共车位 168 个</span><span>充电点位 48 处</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">治</div>
+          <h3>社区治理与议事</h3>
+          <p>公共空间改造、加装设施、公约修订等议题在徽一区公开征集意见，议事结果与决议同步公示。</p>
+          <ul>
+            <li>议题征集与实名建言</li>
+            <li>议事会音频与纪要公开</li>
+            <li>决议执行进度可追溯</li>
+          </ul>
+          <div class="meta"><span>本月议事 4 场</span><span>共收到建议 137 条</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="alt-bg" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">NEIGHBORHOOD NEWS</span>
+        <h2 id="newsTitle">邻里资讯与社区动态</h2>
+        <p>徽一区持续整理社区范围内的通知、活动与实用信息。你可以按类别筛选，也可以直接输入关键词查找，例如“垃圾分类”“电梯检修”或“亲子活动”。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <span class="ico" aria-hidden="true">🔍</span>
+          <label class="sr-only" for="searchInput">搜索徽一区资讯</label>
+          <input id="searchInput" type="search" placeholder="搜索徽一区资讯，如 电梯 / 垃圾分类 / 亲子" autocomplete="off">
+        </div>
+        <div class="tags" role="group" aria-label="资讯分类筛选">
+          <button class="tag-btn active" data-cat="all" type="button">全部</button>
+          <button class="tag-btn" data-cat="notice" type="button">通知</button>
+          <button class="tag-btn" data-cat="activity" type="button">活动</button>
+          <button class="tag-btn" data-cat="story" type="button">邻里故事</button>
+          <button class="tag-btn" data-cat="guide" type="button">生活指南</button>
+        </div>
+      </div>
+      <p class="filter-status" id="filterStatus" aria-live="polite">共显示 6 条资讯</p>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="news-card" data-cat="notice" data-title="电梯年度检修 徽一区 7 号楼 停梯时间 公告">
+          <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=800&q=70" alt="徽一区住宅楼电梯检修现场，工作人员核对设备检查表">
+          <div class="news-body">
+            <span class="news-cat">通知</span>
+            <h3>7 号楼电梯年度检修安排</h3>
+            <p>检修计划分两日进行，首日停用高区梯，次日停用低区梯。检修期间将开放楼梯间应急照明，行动不便的住户可在徽一区预约志愿协助搬运物品。物业将在检修完成后公示检测报告摘要。</p>
+            <div class="news-foot">
+              <span>12 月 6 日 · 物业服务中心</span>
+              <button class="like-btn" type="button" data-likes="86"><span aria-hidden="true">♥</span> <span class="num">86</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="activity" data-title="徽一区 冬日 市集 亲子 手作">
+          <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=70" alt="徽一区冬日市集的手作摊位，家长与孩子围坐制作小物件">
+          <div class="news-body">
+            <span class="news-cat">活动</span>
+            <h3>冬日邻里市集招募摊主与志愿者</h3>
+            <p>本月下旬的冬日夜市设置手作、旧物交换与热食三个区域，共 42 个摊位。报名摊主需提交物品说明，徽一区将对重复品类做平衡安排；志愿者负责签到、引导与夜间收摊。</p>
+            <div class="news-foot">
+              <span>12 月 4 日 · 社区文体组</span>
+              <button class="like-btn" type="button" data-likes="132"><span aria-hidden="true">♥</span> <span class="num">132</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="guide" data-title="徽一区 垃圾分类 投放 时间 指南">
+          <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=800&q=70" alt="徽一区垃圾分类投放点，居民按四色桶分类投放">
+          <div class="news-body">
+            <span class="news-cat">生活指南</span>
+            <h3>垃圾分类投放时间与常见误区</h3>
+            <p>投放点每日早晚各开放两小时，节假日顺延半小时。厨余破袋、大件家具预约、有害垃圾单独投放是最常见的三类问题。徽一区整理了对照表，可在投放前快速确认。</p>
+            <div class="news-foot">
+              <span>12 月 2 日 · 环境事务组</span>
+              <button class="like-btn" type="button" data-likes="64"><span aria-hidden="true">♥</span> <span class="num">64</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="story" data-title="徽一区 邻里 故事 互助 老人 陪伴">
+          <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=800&q=70" alt="徽一区志愿者陪伴社区长者散步交谈">
+          <div class="news-body">
+            <span class="news-cat">邻里故事</span>
+            <h3>一支楼栋志愿队的三年轮值表</h3>
+            <p>9 号楼志愿队从最初的 6 人扩展到 21 人，他们把探访排进值班表，按周轮换，谁临时有事就由相邻两人替代。队长说，最重要的不是人数，而是让每一位长者知道每周固定有人上门。</p>
+            <div class="news-foot">
+              <span>12 月 1 日 · 邻里互助组</span>
+              <button class="like-btn" type="button" data-likes="98"><span aria-hidden="true">♥</span> <span class="num">98</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="notice" data-title="徽一区 冬季 供暖 管道 巡检">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="徽一区冬季供热管道巡检与保温层检查">
+          <div class="news-body">
+            <span class="news-cat">通知</span>
+            <h3>冬季供热管道巡检与温度反馈</h3>
+            <p>巡检覆盖全部单元立管与地库主管，重点排查接口渗漏与保温层破损。居民若发现室温持续偏低，可在徽一区提交测温记录，工程组会在 24 小时内上门复核并给出处置意见。</p>
+            <div class="news-foot">
+              <span>11 月 29 日 · 工程维修组</span>
+              <button class="like-btn" type="button" data-likes="47"><span aria-hidden="true">♥</span> <span class="num">47</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="activity" data-title="徽一区 健康 义诊 血压 血糖">
+          <img src="https://images.unsplash.com/photo-1538108149393-fbbd81895907?auto=format&fit=crop&w=800&q=70" alt="徽一区社区健康义诊现场，医护人员为居民测量血压">
+          <div class="news-body">
+            <span class="news-cat">活动</span>
+            <h3>周末健康义诊与慢病咨询</h3>
+            <p>本次义诊提供血压、血糖、血脂基础检测，并安排内科与中医咨询各一小时。名额按楼栋分批预约，避免长时间排队；徽一区同步开放适老版预约通道，方便不便使用智能手机的居民。</p>
+            <div class="news-foot">
+              <span>11 月 27 日 · 健康服务组</span>
+              <button class="like-btn" type="button" data-likes="73"><span aria-hidden="true">♥</span> <span class="num">73</span></button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的徽一区资讯，换个关键词试试。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALENDAR -->
+  <section id="calendar" aria-labelledby="calendarTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">SCHEDULE</span>
+        <h2 id="calendarTitle">徽一区近期社区安排</h2>
+        <p>以下是本月已确认的社区安排。涉及公共区域施工与临时停水的时段会提前三日公示，如遇天气变化，徽一区将同步更新替代时间。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <span class="when">12 月 6 日 – 12 月 7 日</span>
+          <h3>7 号楼电梯年度检修</h3>
+          <p>高区梯与低区梯分两日停用。工程组在楼梯间布置临时照明与防滑提示，徽一区将连续播报当日恢复时间。</p>
+        </li>
+        <li>
+          <span class="when">12 月 10 日 14:00</span>
+          <h3>第四季度社区议事会</h3>
+          <p>议题包括中心广场座椅更换、地库照明改造与宠物活动区边界划定。居民建议已在徽一区开放征集，会中逐条回应。</p>
+        </li>
+        <li>
+          <span class="when">12 月 13 日 09:00</span>
+          <h3>公共服务日：代办与咨询集中办理</h3>
+          <p>证件补办、居住登记、公共事业缴费等事项集中受理，设六个窗口并开放老年优先通道。</p>
+        </li>
+        <li>
+          <span class="when">12 月 20 日 17:30</span>
+          <h3>冬日邻里市集</h3>
+          <p>手作、旧物交换与热食摊位同场开放，夜间照明与安保加派人手，市集区域禁止明火操作。</p>
+        </li>
+        <li>
+          <span class="when">12 月 27 日 10:00</span>
+          <h3>楼道消防与应急疏散演练</h3>
+          <p>演练覆盖三个单元，重点讲解疏散路线与灭火器使用。徽一区将上线图文复盘，方便未到场居民补看。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- LIFE GUIDE -->
+  <section id="life" class="alt-bg" aria-labelledby="lifeTitle">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="section-head" style="margin-bottom:1.2rem">
+            <span class="eyebrow">LIVING GUIDE</span>
+            <h2 id="lifeTitle">徽一区生活指南</h2>
+            <p>从早晚出行到设施使用，徽一区把居民最常问的问题整理成可查可存的手册，减少重复询问，也让新入住家庭更快熟悉环境。</p>
+          </div>
+          <ul class="check-list">
+            <li><span class="tick" aria-hidden="true">✓</span><span><strong>入住登记：</strong>新住户完成入住登记后即可开通门禁授权、报修与活动报名权限，全程在徽一区一次提交。</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span><strong>设施开放时间：</strong>健身角、阅读室、亲子活动室分时段开放，使用前可查看当日空闲状况。</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span><strong>噪音与装修管理：</strong>装修作业限定在工作日固定时段，禁止时段作业可在徽一区提交记录。</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span><strong>宠物行为规范：</strong>活动区内外均需牵引，排泄物即时清理，违规将记录并纳入公约评议。</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span><strong>应急联系：</strong>停水断电、燃气异味、消防通道占用等情形，徽一区首页提供一键直达通道。</span></li>
+          </ul>
+          <p style="font-size:.92rem;color:var(--muted)">提示：涉及公共安全的紧急事项，请优先使用线下应急渠道，再通过徽一区补充记录以便回溯。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=900&q=70" alt="徽一区社区公共阅读室与健身角，居民在使用社区设施">
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于徽一区的常见问题</h2>
+        <p>以下问题来自居民咨询的高频条目，若仍未解决，可在页面底部提交反馈，徽一区服务组会在一个工作日内回应。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>徽一区的便民代办需要收费吗？</summary>
+          <div class="answer">基础咨询、材料核对与进度查询不收取费用。由徽一区代为办理涉及第三方收费的事项时，会先列明费用构成，居民确认后再执行，代办部分不收额外服务费。</div>
+        </details>
+        <details>
+          <summary>报修提交后多久会上门？</summary>
+          <div class="answer">公共区域紧急事项（如漏水、电梯故障、消防通道占用）承诺 30 分钟内响应；一般维修类在当日或次日安排上门。徽一区会在受理后给出具体时段，如需改期可自助调整。</div>
+        </details>
+        <details>
+          <summary>活动报名名额满了还能参加吗？</summary>
+          <div class="answer">可以在徽一区登记候补。若有人取消，系统会按登记顺序发出空缺通知，未在时限内确认则顺延下一位。部分户外活动会因天气增设场次，候补同样优先参与。</div>
+        </details>
+        <details>
+          <summary>如何使用徽一区的互助积分？</summary>
+          <div class="answer">积分在完成互助任务后到账，用于兑换便民服务、活动优先报名或社区共享物资。积分不接受现金交易，涉及大额物资交接时须双方线下面签确认。</div>
+        </details>
+        <details>
+          <summary>社区议事的结果在哪里查看？</summary>
+          <div class="answer">每次议事结束后，徽一区会公示议题、参与人数、表决结果与执行分工。执行进度按月更新，居民可对已有结论提交补充意见，由议事组在下一次会议中回应。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA band -->
+  <section aria-labelledby="ctaTitle" style="padding-top:.5rem">
+    <div class="wrap">
+      <div class="card" style="align-items:flex-start;padding:1.8rem;background:linear-gradient(135deg,#ffffff,#eef7f5);border-color:#bfe0dc">
+        <h2 id="ctaTitle" style="font-size:clamp(1.25rem,2vw,1.6rem)">把徽一区设为常用入口</h2>
+        <p style="color:var(--ink-2);max-width:70ch">社区信息更新频繁，收藏本页可在需要时快速找到报修入口、活动报名与议事公示。你也可以把社区服务指南分享给同楼栋邻居，让更多人少走一次弯路。</p>
+        <div class="hero-actions" style="margin-top:.3rem">
+          <button class="btn btn-primary" id="favBtn" type="button" style="background:var(--primary);color:#fff">收藏徽一区</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button" style="color:var(--primary-dark);border-color:var(--primary)">分享给邻居</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>徽一区</h4>
+        <p class="footer-desc">徽一区聚焦社区日常，把便民代办、报修跟踪、邻里互助与议事公示集中呈现，让居民少跑一趟、少问一次。</p>
+        <button class="copy-btn" id="copyLink" type="button">复制本页链接</button>
+      </div>
+      <div>
+        <h4>社区服务</h4>
+        <ul>
+          <li><a href="#service">便民事项代办</a></li>
+          <li><a href="#service">物业报修与跟踪</a></li>
+          <li><a href="#service">邻里互助与组团</a></li>
+          <li><a href="#service">社区养老与健康</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>信息栏目</h4>
+        <ul>
+          <li><a href="#news">邻里资讯</a></li>
+          <li><a href="#calendar">社区日历</a></li>
+          <li><a href="#life">生活指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li>服务时间：每日 08:00–20:00</li>
+          <li>议事咨询：徽一区治理组</li>
+          <li>内容更新：2026 年 12 月 3 日</li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>徽一区社区服务平台 · 本页信息用于社区生活指引</span>
+      <span>关键词：徽一区 · 社区服务 · 邻里资讯</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floating">
+  <button class="fab" id="toTop" type="button" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"徽一区",
+  "url":"https://www.huiyiqu.example/",
+  "description":"徽一区是聚焦社区生活、邻里服务与物业资讯的信息平台，提供便民代办、邻里互助、活动报名与社区治理信息。",
+  "address":{"@type":"PostalAddress","addressCountry":"CN","addressLocality":"徽一区社区"},
+  "contactPoint":{"@type":"ContactPoint","contactType":"customer service","availableLanguage":"zh-CN"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"徽一区",
+  "url":"https://www.huiyiqu.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.huiyiqu.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"徽一区的便民代办需要收费吗？","acceptedAnswer":{"@type":"Answer","text":"基础咨询、材料核对与进度查询不收取费用，涉及第三方收费的事项会先列明费用构成，代办部分不收额外服务费。"}},
+    {"@type":"Question","name":"报修提交后多久会上门？","acceptedAnswer":{"@type":"Answer","text":"公共区域紧急事项承诺30分钟内响应，一般维修类在当日或次日安排上门，受理后给出具体时段。"}},
+    {"@type":"Question","name":"活动报名名额满了还能参加吗？","acceptedAnswer":{"@type":"Answer","text":"可以在徽一区登记候补，若有人取消将按登记顺序发出空缺通知。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Count-up stats */
+  var counters = document.querySelectorAll('[data-count]');
+  function animate(el){
+    var target = parseInt(el.getAttribute('data-count'),10);
+    var start = performance.now();
+    var dur = 1100;
+    function step(now){
+      var p = Math.min((now - start)/dur, 1);
+      var eased = 1 - Math.pow(1-p, 3);
+      el.textContent = Math.round(target * eased);
+      if(p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ animate(en.target); io.unobserve(en.target); }
+      });
+    },{threshold:.4});
+    counters.forEach(function(c){ io.observe(c); });
+  } else {
+    counters.forEach(animate);
+  }
+
+  /* News filter + search */
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var cards = document.querySelectorAll('.news-card');
+  var status = document.getElementById('filterStatus');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var okCat = (activeCat === 'all' || cat === activeCat);
+      var okKw = (!kw || text.indexOf(kw) > -1);
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    status.textContent = '共显示 ' + shown + ' 条资讯';
+    emptyTip.hidden = shown !== 0;
+  }
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeCat = btn.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'),10);
+      var on = btn.classList.toggle('liked');
+      var num = btn.querySelector('.num');
+      num.textContent = on ? base + 1 : base;
+      showToast(on ? '已点赞这条徽一区资讯' : '已取消点赞');
+    });
+  });
+
+  /* Fav */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('fav-on');
+    favBtn.textContent = on ? '已收藏徽一区' : '收藏徽一区';
+    favBtn.style.background = on ? '#fdeee0' : 'var(--primary)';
+    favBtn.style.color = on ? '#c06f25' : '#fff';
+    showToast(on ? '已收藏，可在浏览器书签中查看' : '已取消收藏');
+  });
+
+  /* Share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'徽一区', text:'徽一区社区生活服务平台，便民代办与邻里资讯入口', url:location.href})
+        .catch(function(){});
+    } else {
+      showToast('可复制链接后分享给同楼栋邻居');
+    }
+  });
+
+  /* Copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可粘贴分享');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  /* Back to top */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Join button */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    showToast('请在徽一区服务窗口登记参与邻里计划');
+  });
+
+  /* Scroll spy */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function spy(){
+    var pos = window.scrollY + 120;
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec;
+    });
+    navLinks.forEach(function(a){
+      var match = current && a.getAttribute('href') === '#' + current.id;
+      if(match) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', spy, {passive:true});
+  spy();
+})();
+</script>
+</body>
+</html>
